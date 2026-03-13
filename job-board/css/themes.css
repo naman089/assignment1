@@ -1,0 +1,54 @@
+[data-theme="dark"] {
+    --color-bg: #0F0F0E;
+    --color-surface: #1A1A18;
+    --color-surface-2: #242422;
+    --color-surface-hover: #2E2E2B;
+    --color-overlay: rgba(0, 0, 0, 0.65);
+
+    --color-border: #2E2E2B;
+    --color-border-focus: #4F76F6;
+
+    --color-text-primary: #F2F1EE;
+    --color-text-secondary: #9B9A93;
+    --color-text-muted: #636259;
+    --color-text-inverse: #0F0F0E;
+    --color-text-brand: #4F76F6;
+
+    --color-brand: #4F76F6;
+    --color-brand-hover: #6B8EF8;
+    --color-brand-light: rgba(79, 118, 246, 0.15);
+    --color-brand-subtle: rgba(79, 118, 246, 0.10);
+    --color-brand-text: #4F76F6;
+
+    --color-tag-bg: #2E2E2B;
+    --color-tag-text: #9B9A93;
+
+    --color-success: #4ADE80;
+    --color-success-bg: rgba(74, 222, 128, 0.12);
+    --color-warning: #FCD34D;
+    --color-warning-bg: rgba(252, 211, 77, 0.12);
+    --color-error: #F87171;
+    --color-error-bg: rgba(248, 113, 113, 0.12);
+    --color-error-text: #F87171;
+
+    --color-badge-fulltime: rgba(79, 118, 246, 0.15);
+    --color-badge-fulltime-t: #93B4FF;
+    --color-badge-contract: rgba(154, 52, 18, 0.15);
+    --color-badge-contract-t: #FDBA74;
+    --color-badge-parttime: rgba(22, 101, 52, 0.15);
+    --color-badge-parttime-t: #4ADE80;
+    --color-badge-internship: rgba(107, 33, 168, 0.15);
+    --color-badge-internship-t: #D8B4FE;
+
+    --color-badge-remote: rgba(22, 101, 52, 0.15);
+    --color-badge-remote-t: #4ADE80;
+    --color-badge-hybrid: rgba(30, 64, 175, 0.15);
+    --color-badge-hybrid-t: #93C5FD;
+    --color-badge-onsite: rgba(154, 52, 18, 0.15);
+    --color-badge-onsite-t: #FDBA74;
+
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5), 0 1px 4px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.6);
+    --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.7);
+}

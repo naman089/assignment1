@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="TalentBridge — Browse hand-verified listings from top companies hiring right now. Find your next role. No noise, just opportunity." />
+  <title>TalentBridge — Find Your Next Role</title>
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/utilities.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+</head>
+
+<body>
+
+  <header>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <div class="nav__inner">
+
+        <div class="nav__brand">
+          <a href="#" class="nav__brand" aria-label="TalentBridge home">
+            <div class="nav__logo-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                </path>
+              </svg>
+            </div>
+            <span class="nav__logo-text">Talent<span>Bridge</span></span>
+          </a>
+        </div>
+
+        <ul class="nav__links" role="list">
+          <li><a href="#listings-section" class="nav__link active" aria-current="page">Find Jobs</a></li>
+          <li><a href="#" class="nav__link">Companies</a></li>
+          <li><a href="#" class="nav__link">Salaries</a></li>
+          <li><a href="#" class="nav__link">Resources</a></li>
+        </ul>
+
+        <div class="nav__actions">
+          <button class="btn-icon" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <a href="#" class="btn-nav-cta" aria-label="Post a job listing">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            Post a Job
+          </a>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-label="Hero - search and discover jobs">
+      <div class="hero__inner">
+
+        <p class="hero__label" aria-hidden="true">FIND YOUR NEXT OPPORTUNITY</p>
+
+        <h1 class="hero__title">
+          Find your next role.<br />
+          No noise, just opportunity.
+        </h1>
+
+        <p class="hero__subtitle">
+          Browse hand-verified listings from top companies hiring right now.
+        </p>
+
+        <div class="hero__search" role="search" aria-label="Job search">
+          <div class="search-field">
+            <svg class="search-field__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="search-input" class="search-input" placeholder="Job title, keyword, or company..."
+              aria-label="Search by job title, keyword, or company" autocomplete="off" />
+          </div>
+
+          <div class="location-select-wrap">
+            <select id="location-select" class="location-select" aria-label="Filter by location or work mode">
+              <option value="all">All Locations</option>
+              <option value="Remote">Remote</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="On-site">On-site</option>
+              <option value="San Francisco">San Francisco</option>
+              <option value="New York">New York</option>
+              <option value="Austin">Austin</option>
+              <option value="Seattle">Seattle</option>
+              <option value="Toronto">Toronto</option>
+              <option value="Sydney">Sydney</option>
+            </select>
+          </div>
+
+          <button class="btn-search" id="hero-search-btn" aria-label="Search jobs">
+            Search Jobs
+          </button>
+        </div>
+
+        <div class="hero__stats" aria-label="Job board statistics">
+          <div class="hero__stat">
+            <p class="hero__stat-num">4,280</p>
+            <p class="hero__stat-label">open roles</p>
+          </div>
+          <div class="hero__stat">
+            <p class="hero__stat-num">820</p>
+            <p class="hero__stat-label">companies</p>
+          </div>
+          <div class="hero__stat">
+            <p class="hero__stat-num">340</p>
+            <p class="hero__stat-label">remote positions</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="listings-section" class="page-container" aria-label="Job listings">
+      <div class="main-grid">
+
+        <aside class="sidebar" aria-label="Filter jobs">
+
+          <div class="sidebar__header" id="sidebar-header" role="button" aria-expanded="false"
+            aria-controls="sidebar-body" tabindex="0">
+            <h2 class="sidebar__title">FILTERS</h2>
+            <button class="sidebar__clear-link" id="sidebar-clear-btn" aria-label="Clear all filters">Clear All</button>
+            <svg class="sidebar__toggle-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+
+          <div class="sidebar__body" id="sidebar-body" role="region" aria-label="Filter options">
+            <div style="padding: var(--space-4) var(--space-4) 0;">
+
+              <div class="filter-section">
+                <span class="filter-section__label" id="label-type">JOB TYPE</span>
+                <fieldset style="border:none;padding:0;margin:0;" aria-labelledby="label-type">
+                  <div class="checkbox-list">
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="type" value="Full-time" aria-label="Full-time" />
+                        <span class="checkbox-item__label">Full-time</span>
+                      </div>
+                      <span class="checkbox-item__count">12</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="type" value="Part-time" aria-label="Part-time" />
+                        <span class="checkbox-item__label">Part-time</span>
+                      </div>
+                      <span class="checkbox-item__count">1</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="type" value="Contract" aria-label="Contract" />
+                        <span class="checkbox-item__label">Contract</span>
+                      </div>
+                      <span class="checkbox-item__count">2</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="type" value="Internship" aria-label="Internship" />
+                        <span class="checkbox-item__label">Internship</span>
+                      </div>
+                      <span class="checkbox-item__count">3</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="filter-section">
+                <span class="filter-section__label" id="label-workmode">WORK MODE</span>
+                <fieldset style="border:none;padding:0;margin:0;" aria-labelledby="label-workmode">
+                  <div class="checkbox-list">
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="workmode" value="Remote" aria-label="Remote" />
+                        <span class="checkbox-item__label">Remote</span>
+                      </div>
+                      <span class="checkbox-item__count">7</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="workmode" value="Hybrid" aria-label="Hybrid" />
+                        <span class="checkbox-item__label">Hybrid</span>
+                      </div>
+                      <span class="checkbox-item__count">7</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="workmode" value="On-site" aria-label="On-site" />
+                        <span class="checkbox-item__label">On-site</span>
+                      </div>
+                      <span class="checkbox-item__count">4</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="filter-section">
+                <span class="filter-section__label" id="label-experience">EXPERIENCE LEVEL</span>
+                <fieldset style="border:none;padding:0;margin:0;" aria-labelledby="label-experience">
+                  <div class="checkbox-list">
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="experience" value="Junior" aria-label="Entry Level" />
+                        <span class="checkbox-item__label">Entry Level</span>
+                      </div>
+                      <span class="checkbox-item__count">3</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="experience" value="Mid" aria-label="Mid Level" />
+                        <span class="checkbox-item__label">Mid Level</span>
+                      </div>
+                      <span class="checkbox-item__count">7</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="experience" value="Senior" aria-label="Senior" />
+                        <span class="checkbox-item__label">Senior</span>
+                      </div>
+                      <span class="checkbox-item__count">6</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="experience" value="Lead" aria-label="Lead / Manager" />
+                        <span class="checkbox-item__label">Lead / Manager</span>
+                      </div>
+                      <span class="checkbox-item__count">2</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="filter-section">
+                <span class="filter-section__label" id="label-salary">SALARY RANGE</span>
+                <fieldset style="border:none;padding:0;margin:0;" aria-labelledby="label-salary">
+                  <div class="checkbox-list">
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="salary" value="under50" aria-label="Under $50k" />
+                        <span class="checkbox-item__label">Under $50k</span>
+                      </div>
+                      <span class="checkbox-item__count">2</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="salary" value="50to100" aria-label="$50k to $100k" />
+                        <span class="checkbox-item__label">$50k – $100k</span>
+                      </div>
+                      <span class="checkbox-item__count">3</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="salary" value="100to150" aria-label="$100k to $150k" />
+                        <span class="checkbox-item__label">$100k – $150k</span>
+                      </div>
+                      <span class="checkbox-item__count">5</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="salary" value="150plus" aria-label="$150k and above" />
+                        <span class="checkbox-item__label">$150k+</span>
+                      </div>
+                      <span class="checkbox-item__count">8</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="filter-section">
+                <span class="filter-section__label" id="label-category">CATEGORY</span>
+                <fieldset style="border:none;padding:0;margin:0;" aria-labelledby="label-category">
+                  <div class="checkbox-list">
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Engineering" aria-label="Engineering" />
+                        <span class="checkbox-item__label">Engineering</span>
+                      </div>
+                      <span class="checkbox-item__count">9</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Design" aria-label="Design" />
+                        <span class="checkbox-item__label">Design</span>
+                      </div>
+                      <span class="checkbox-item__count">3</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Product" aria-label="Product" />
+                        <span class="checkbox-item__label">Product</span>
+                      </div>
+                      <span class="checkbox-item__count">1</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Data" aria-label="Data" />
+                        <span class="checkbox-item__label">Data</span>
+                      </div>
+                      <span class="checkbox-item__count">1</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Marketing" aria-label="Marketing" />
+                        <span class="checkbox-item__label">Marketing</span>
+                      </div>
+                      <span class="checkbox-item__count">1</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Mobile" aria-label="Mobile" />
+                        <span class="checkbox-item__label">Mobile</span>
+                      </div>
+                      <span class="checkbox-item__count">2</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="Security" aria-label="Security" />
+                        <span class="checkbox-item__label">Security</span>
+                      </div>
+                      <span class="checkbox-item__count">1</span>
+                    </label>
+                    <label class="checkbox-item">
+                      <div class="checkbox-item__left">
+                        <input type="checkbox" name="category" value="AI / ML" aria-label="AI and ML" />
+                        <span class="checkbox-item__label">AI / ML</span>
+                      </div>
+                      <span class="checkbox-item__count">1</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+
+            </div>
+          </div>
+        </aside>
+
+        <div class="content-area">
+
+          <div class="filter-bar" aria-live="polite" aria-label="Active filters">
+            <div class="filter-chips-row" id="filter-chips" role="list" aria-label="Active filter chips">
+            </div>
+          </div>
+
+          <div class="toolbar" role="toolbar" aria-label="Job listing controls">
+            <div class="toolbar__left">
+              <button class="btn-mobile-filter" id="btn-mobile-filter" aria-label="Show filters"
+                aria-controls="sidebar-body">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <line x1="4" y1="6" x2="20" y2="6"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                  <line x1="11" y1="18" x2="13" y2="18"></line>
+                </svg>
+                Filters
+              </button>
+
+              <p class="results-count" id="results-count" aria-live="polite">
+                Showing <strong>18</strong> jobs
+              </p>
+            </div>
+
+            <div class="toolbar__right">
+              <label for="sort-select" class="sr-only">Sort jobs by</label>
+              <select id="sort-select" class="sort-select" aria-label="Sort jobs by">
+                <option value="recent">Most Recent</option>
+                <option value="salary">Highest Salary</option>
+                <option value="relevance">Relevance</option>
+              </select>
+
+              <div class="view-toggle" role="group" aria-label="Switch between list and grid view">
+                <button class="view-toggle__btn active" data-view="list" aria-label="List view" aria-pressed="true"
+                  title="List view">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                  </svg>
+                </button>
+                <button class="view-toggle__btn" data-view="grid" aria-label="Grid view" aria-pressed="false"
+                  title="Grid view">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="jobs-container" class="jobs-container" role="list" aria-label="Job listings">
+          </div>
+
+          <nav id="pagination" class="pagination" aria-label="Job listings pagination">
+          </nav>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p>&copy; 2026 TalentBridge. Built with ❤️ using vanilla HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-job-detail" role="dialog" aria-modal="true" aria-labelledby="jd-modal-title"
+    aria-hidden="true">
+    <div class="modal-box" role="document">
+
+      <div class="modal-header">
+        <h2 class="modal-header__title" id="jd-modal-title">Job Details</h2>
+        <button class="btn-modal-close" aria-label="Close job detail">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="jd-body" aria-live="polite">
+      </div>
+
+      <div class="jd-modal-footer">
+        <p class="text-muted text-sm">Review the details above before applying</p>
+        <button class="btn-apply-now" id="jd-apply-now-btn" aria-label="Apply now for this job">
+          Apply Now →
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-apply" role="dialog" aria-modal="true" aria-labelledby="apply-modal-title"
+    aria-hidden="true">
+    <div class="modal-box apply-modal-box" role="document">
+
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-header__title" id="apply-modal-title">Apply for this Role</h2>
+          <p class="text-sm text-muted mt-sm" id="apply-job-title">Loading...</p>
+        </div>
+        <button class="btn-modal-close" aria-label="Close application form">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <form id="apply-form" novalidate aria-label="Job application form">
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label class="form-label" for="apply-firstname">
+                First Name <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input type="text" id="apply-firstname" class="form-control" placeholder="Jane" autocomplete="given-name"
+                required aria-required="true" />
+              <p class="error-message" id="apply-firstname-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="apply-lastname">
+                Last Name <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input type="text" id="apply-lastname" class="form-control" placeholder="Doe" autocomplete="family-name"
+                required aria-required="true" />
+              <p class="error-message" id="apply-lastname-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="apply-email">
+                Email Address <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input type="email" id="apply-email" class="form-control" placeholder="jane@example.com"
+                autocomplete="email" required aria-required="true" />
+              <p class="error-message" id="apply-email-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="apply-phone">
+                Phone Number <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input type="tel" id="apply-phone" class="form-control" placeholder="+1 (555) 000-0000" autocomplete="tel"
+                required aria-required="true" />
+              <p class="error-message" id="apply-phone-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+            <div class="form-group full-span">
+              <label class="form-label" for="apply-url">
+                Portfolio / LinkedIn URL
+              </label>
+              <input type="url" id="apply-url" class="form-control" placeholder="https://linkedin.com/in/yourname"
+                autocomplete="url" />
+              <p class="error-message" id="apply-url-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+            <div class="form-group full-span">
+              <label class="form-label" for="apply-resume">
+                Resume <span class="required" aria-hidden="true">*</span>
+              </label>
+              <div class="file-upload-area" role="button" tabindex="0"
+                aria-label="Upload resume — click or drag a PDF or Word document">
+                <input type="file" id="apply-resume" name="resume"
+                  accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                  aria-required="true" required />
+                <div class="file-upload-area__icon" aria-hidden="true">📎</div>
+                <p class="file-upload-area__text">
+                  <span>Click to upload</span> or drag &amp; drop<br />
+                  <span class="text-muted" style="font-size:var(--text-xs)">PDF, DOC or DOCX up to 10 MB</span>
+                </p>
+              </div>
+              <p class="file-name-display" id="resume-filename" aria-live="polite"></p>
+              <p class="error-message" id="apply-resume-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+            <div class="form-group full-span">
+              <label class="form-label" for="apply-cover">
+                Cover Note <span class="required" aria-hidden="true">*</span>
+              </label>
+              <textarea id="apply-cover" class="form-control"
+                placeholder="Tell the hiring manager why you're a great fit for this role..." rows="4" required
+                aria-required="true" aria-describedby="cover-hint"></textarea>
+              <p id="cover-hint" class="text-xs text-muted mt-sm">Minimum 30 characters. Be specific about your relevant
+                experience.</p>
+              <p class="error-message" id="apply-cover-error" role="alert">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </p>
+            </div>
+
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn-cancel" id="apply-cancel-btn">Cancel</button>
+            <button type="submit" class="btn-submit">Submit Application →</button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-success" role="dialog" aria-modal="true" aria-labelledby="success-title"
+    aria-hidden="true">
+    <div class="modal-box success-modal-box" role="document">
+
+      <div class="modal-header">
+        <span></span>
+        <button class="btn-modal-close" aria-label="Close success confirmation">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="success-modal-body">
+        <div class="success-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <h2 class="success-title" id="success-title">Application Sent! 🎉</h2>
+        <p class="success-subtitle">
+          Your application has been submitted successfully. The hiring team will be in touch within 3–5 business days.
+        </p>
+
+        <button class="btn-done" id="btn-success-done" aria-label="Close and continue browsing">
+          Continue Browsing
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/form.js"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('theme-toggle');
+      const iconSun = document.getElementById('icon-sun');
+      const iconMoon = document.getElementById('icon-moon');
+
+      function applyTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        localStorage.setItem('jb-theme', theme);
+
+        if (theme === 'dark') {
+          iconSun.classList.remove('hidden');
+          iconMoon.classList.add('hidden');
+          themeToggle.setAttribute('aria-label', 'Switch to light mode');
+        } else {
+          iconSun.classList.add('hidden');
+          iconMoon.classList.remove('hidden');
+          themeToggle.setAttribute('aria-label', 'Switch to dark mode');
+        }
+      }
+
+      const savedTheme = localStorage.getItem('jb-theme') || 'light';
+      applyTheme(savedTheme);
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const current = root.getAttribute('data-theme');
+          applyTheme(current === 'dark' ? 'light' : 'dark');
+        });
+      }
+
+      const observer = new MutationObserver((mutations) => {
+        mutations.forEach(m => {
+          if (m.type === 'attributes' && m.attributeName === 'class') {
+            const el = m.target;
+            const isOpen = el.classList.contains('is-open');
+            el.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+          }
+        });
+      });
+
+      document.querySelectorAll('.modal-backdrop').forEach(modal => {
+        observer.observe(modal, { attributes: true });
+      });
+
+      initModalCloseButtons();
+      initFilters();
+      initForm();
+
+      applyFilters();
+
+    })();
+  </script>
+
+</body>
+
+</html>
